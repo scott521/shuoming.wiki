@@ -2,7 +2,7 @@
 
     1.在网站用户中心里，复制节点订阅链接；
 
-![](https://ss.00ling.cn/1.gif)
+![](https://i.loli.net/2019/07/21/5d3400d32e4c165341.gif)
 
     2.打开 Shadowsocks，点击左上角「ShadowsocksR ▼」；
 
