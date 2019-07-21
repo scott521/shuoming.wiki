@@ -12,7 +12,7 @@
 
     4在网站用户中心里，复制节点订阅链接；
 
-![](http://beiyong.me/shuoming/picture/15b0990d959a2e3b.png)
+![](https://ss.00ling.cn/1.gif)
 
     5打开Potatso Lite，点击「点击添加」后点击订阅；
 
