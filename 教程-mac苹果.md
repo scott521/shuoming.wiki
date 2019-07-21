@@ -22,7 +22,7 @@
 
     6.在网站用户中心里，复制节点订阅链接；
 
-![](http://beiyong.me/shuoming/picture/15b098ee672e435a.png)
+![](https://ss.00ling.cn/1.gif)
 
     7.点击任务栏的小飞机，点击「服务器」-「打开时自动更新订阅」；
 
