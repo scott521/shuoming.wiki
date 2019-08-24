@@ -33,3 +33,5 @@
 出现如下情况一般都可以正常翻墙了
 
 ![](http://beiyong.me/shuoming/picture/15b099159ce68a02.png)
+
+全部步骤走完了还是连不上？
